@@ -1,0 +1,102 @@
+/* Загальні стилі для тіла сторінки */
+body {
+  font-family: "Times New Roman", Times, serif; /* шрифт Times New Roman */
+  font-size: 14px;                             /* розмір тексту 14 пікселів */
+  background-color: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Заголовок сайту */
+header {
+  background-color: #1a237e;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* Навігаційне меню */
+nav a {
+  color: #bbdefb;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Основний контент сторінки */
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 20px auto 0 auto;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Розділи та підзаголовки */
+section h2 {
+  margin-top: 2em;
+  color: #2a2a6a;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 4px;
+}
+
+/* Нумеровані списки */
+ol {
+  padding-left: 1.2em;
+  line-height: 1.6;
+}
+
+/* Посилання */
+a {
+  color: #0033cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Підвал сайту */
+footer {
+  background-color: #1a237e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+.image-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.image-row img {
+  flex: 1;
+  max-width: 32%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.image-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.image-row img {
+  flex: 1;
+  max-width: 32%;
+  height: auto;
+  border-radius: 8px
+}
